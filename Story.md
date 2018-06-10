@@ -1,0 +1,1 @@
+Barbarians are attacking the cities. Wizards are trying to save the city using spells.For wizards to save the cities they are using spells. Spells are missing some words where the player helps them figure out. If the player can not help on time the city falls and barbarians conquer.

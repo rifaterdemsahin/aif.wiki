@@ -1,0 +1,1 @@
+The OnePlus 6 mobile features a 6.28" (15.95 cm) display with a screen resolution of 1080 x 2280 pixels and runs on Android v8.1 (Oreo) operating system.

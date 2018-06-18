@@ -5,3 +5,7 @@
 For Git Related Details Please Check
 
 https://git-scm.com/book/en/v2/Getting-Started-Git-Basics
+
+How to do a Pull request
+
+https://youtu.be/e3bjQX9jIBk

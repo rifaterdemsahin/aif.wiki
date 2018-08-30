@@ -6,7 +6,7 @@ Freelancer : Estimates the time
 
 Producer : Negotitates the time
 
-Freelancer : Creates a screenshare and shares with the producer
+Freelancer : Creates a video to explain his work and shares with the producer
 
 Producer : Approves the work and pays the milestone
 

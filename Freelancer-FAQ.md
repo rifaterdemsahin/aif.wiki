@@ -10,3 +10,6 @@ Payments are done daily after the documentation.
 
 Question-4 If weekly will it be done through freelancer tracker?
 There is no freelancer, we rehire based on existing work support.
+
+Question-5 what is the step by step process ?
+https://github.com/rifaterdemsahin/aif/wiki/Freelancer-task-delegation
